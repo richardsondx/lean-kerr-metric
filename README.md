@@ -1,5 +1,8 @@
 # lean-kerr-metric
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
 This repo maps the first missing formal step for the Kerr metric in Lean. It lists what Lean needs before the Kerr metric can be built. It proves nothing.
 
 ## Part of Physics in Lean
